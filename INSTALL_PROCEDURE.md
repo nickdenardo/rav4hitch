@@ -12,7 +12,7 @@
 ## 0. Before you start
 
 ### Parts check (open the box first)
-- [ ] Hitch cross-member with receiver
+- [x] Hitch cross-member with receiver
 - [ ] 4 side arms, stamped/numbered **4, 5, 6, 7** (5 and 7 go on the right, 4 and 6 on the left)
 - [ ] Bolts, nuts, and washers (12 mounting points in total: 8 to the chassis rails and 4 from side arms to the hitch)
 - [ ] Shims
