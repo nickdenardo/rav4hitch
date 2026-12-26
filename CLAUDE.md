@@ -15,7 +15,10 @@ Plan and track a DIY install of the **Genuine Toyota OEM tow hitch** on the owne
 
 **Car-specific facts (confirmed by the owner):**
 - **Gas model:** only the 12 V battery in the engine bay. Skip guide step 4, which covers the hybrid auxiliary battery.
-- **No kick sensor / hands-free liftgate**, so the guide's "Conflicts" entry and step 9-j don't apply.
+- **Power liftgate, no kick sensor.** The guide's hands-free conflict and step 9-j don't apply. Open the liftgate before disconnecting the battery, and check its operation (and re-initialize it if needed) after reconnecting.
+- **Stop-start equipped:** the battery terminal matches guide Fig. 3-2.
+- **Mudguards fitted** (short or long type still to be confirmed).
+- **No trailer wiring planned.**
 - **Missing from the box:** hitch plug (item #10), the paper instructions, and the template. The PDF in this repo replaces the instructions and template. Get the plug from the seller.
 
 ## Hitch
@@ -50,4 +53,4 @@ Plan and track a DIY install of the **Genuine Toyota OEM tow hitch** on the owne
 - Don't commit unrelated personal photos or shipping labels. Check `unboxing/` before any commit.
 
 ## Out of scope (for now)
-- Trailer wiring harness and 4-pin connector bracket. Add it as a separate doc when the owner is ready.
+- Trailer wiring harness and 4-pin connector bracket. The owner doesn't plan to install it.

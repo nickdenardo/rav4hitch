@@ -1,6 +1,6 @@
 # OEM Toyota Tow Hitch Install: 2025 RAV4 XLE AWD (Ice Cap)
 
-**Vehicle:** 2025 Toyota RAV4 XLE AWD, gas, Ice Cap, VIN `2T3P1RFV2SW603467`. No kick sensor or hands-free liftgate.
+**Vehicle:** 2025 Toyota RAV4 XLE AWD, gas, Ice Cap, VIN `2T3P1RFV2SW603467`. **Power liftgate, no kick sensor** (not the hands-free system).
 **Hitch:** Genuine Toyota Tow Hitch **PK960-42R10** (supersedes PK960-42K10). Class III, 2" receiver.
 **Authoritative source:** [`toyota_rav4_hitch_instructions.pdf`](toyota_rav4_hitch_instructions.pdf), the official Toyota guide (PK960-42K10, Issue A 04/24/2019, 27 pp.). Section headings cite its step and page numbers, for example *(Guide 9, pp. 10–12)*.
 **Secondary:** [Morozov Automotive video](https://www.youtube.com/watch?v=VWlfbtvPAv8) (timestamps given where useful) and forum tips ([Appendix C](#appendix-c-tips-from-the-video-and-forums)).
@@ -67,7 +67,8 @@ The paper instructions and template were also missing from the box. The PDF in t
 
 - [ ] **1.1** Check the kit contents for damage or missing parts (see above).
 - [ ] **1.2** Cover the **exhaust tips** with a clean shop towel.
-- [ ] **1.3** **Disconnect the 12 V battery (engine bay, front left).** Use a 10 mm wrench to loosen the **negative (−)** terminal, lift it off, and tuck it away so it can't touch the post. The guide shows two terminal layouts (Fig. 3-1 / 3-2) depending on whether the car has stop-start, so just find the − post.
+- [ ] **1.3** **Open the power liftgate fully *before* disconnecting the battery.** Steps 2.4–2.5 need the cargo opening, and with the battery off the liftgate button won't release the latch. Leave it open until the battery is reconnected in step 8.6. Keep the mechanical key on you, because remote unlock won't work while the battery is off.
+- [ ] **1.4** **Disconnect the 12 V battery (engine bay, front left).** Use a 10 mm wrench to loosen the **negative (−)** terminal, lift it off, and tuck it away so it can't touch the post. This car has **stop-start**, so the terminal location matches **Fig. 3-2** (guide p. 4).
   *Why:* removing the bumper means unplugging connectors (license lamps, rear radar/sensors). Doing that with the battery disconnected avoids shorts and stored fault codes.
 - ~~Guide step 4 (hybrid auxiliary battery in the cargo area)~~: **not applicable**. This car is gas and has only the engine-bay battery.
 
@@ -77,7 +78,7 @@ The paper instructions and template were also missing from the box. The PDF in t
 
 Do each step on **both** sides unless it says otherwise. Keep all fasteners.
 
-- [ ] **2.1 Mudguards** *(Guide 5)*: remove **4 screws** (short-type mudguard, Fig. 5-1) or **5 screws** (long type, Fig. 5-3) per side. Skip this step if the car has no mudguards.
+- [ ] **2.1 Mudguards** *(Guide 5)*: remove **4 screws** (short-type mudguard, Fig. 5-1) or **5 screws** (long type, Fig. 5-3) per side. This car **has mudguards**. Check whether they're the short or long type.
 - [ ] **2.2 Rear bumper side seals** *(Guide 6)*: the fastener count depends on side and mudguard type:
 
   | Side | No mudguard | Short mudguard | Long mudguard |
@@ -97,7 +98,7 @@ Do each step on **both** sides unless it says otherwise. Keep all fasteners.
   3. Underneath: remove **2 clips** (Fig. 9-3).
   4. At each wheel arch: remove **1 clip per side** (Fig. 9-4).
   5. Release **3 claws** on each side, with your hand in the spot shown in Fig. 9-5. Then release **2 claws** on each side (Fig. 9-6).
-  6. **Disconnect every connector** attached to the bumper and note where each harness clip goes. (The guide's step 9-j connector applies only to hands-free liftgates, which this car doesn't have.)
+  6. **Disconnect every connector** attached to the bumper and note where each harness clip goes. (The guide's step 9-j connector is only for the hands-free / kick-sensor system, which this car doesn't have.)
   7. With a helper, release **3 claws + 1 garnish retainer** on each side (Fig. 9-8) and pull the bumper straight back.
   - *Optional (video):* removing the tail lights gives more room. The guide doesn't require it.
 - [ ] **2.6** Lay the bumper cover face-down on blankets.
@@ -173,6 +174,7 @@ On the **right side**, in this order, then **repeat on the left** (Fig. 16-1):
 - [ ] **8.5** Remove the exhaust towel and all protective tape.
 - [ ] **8.6** Reconnect the **negative (−) battery terminal** and torque the nut to **5.4 N·m (48 in·lbf)**, which is roughly snug with a short wrench.
   - Afterwards you may need to reset the clock, trip meters, and radio presets. If a window's auto up/down stops working, hold the switch up for about 2 s after the window closes to re-learn it.
+  - Run the **power liftgate** through a full close and open with its button. If it stops partway, opens to the wrong height, or beeps, re-initialize it per the owner's manual (usually a full close lets it re-learn) **(check owner's manual)**.
 - [ ] **8.7** Check: **no fasteners left over** and **even gaps** all round.
 - Trailer wiring (4-pin bracket, Fig. 19-2) is a separate kit with its own instructions. Not part of this job.
 
@@ -195,6 +197,7 @@ On the **right side**, in this order, then **repeat on the left** (Fig. 16-1):
 
 **Additional checks:**
 - [ ] Tail, brake, reverse, turn, and license-plate lamps all work.
+- [ ] Power liftgate opens and closes normally.
 - [ ] Start the car: **no Blind Spot Monitor / Rear Cross Traffic Alert** or other warnings.
 - [ ] *(Good practice, not a guide requirement)* Re-check hitch bolt torque after the first tow or a few hundred miles.
 
@@ -231,12 +234,13 @@ On the **right side**, in this order, then **repeat on the left** (Fig. 16-1):
 - A **19 mm ratcheting wrench** saves a lot of time, especially on the cramped passenger side ([RAV4World](https://www.rav4world.com/threads/diy-oem-hitch-install.312376/)).
 - The bumper clips (often green) break easily. Use a trim tool to open the channel before pulling, and have spares.
 - A jigsaw or oscillating tool also works for the cutout, but have someone hold the bumper steady.
-- If you're not installing the trailer wiring yet, you still cut the full template shape, because the wiring bracket attaches at that opening later.
+- The template's lower-left extension makes room for the trailer-wiring connector bracket. **No wiring is planned for this car**, so whether to cut the full shape or only the receiver opening is an open decision ([Appendix D](#appendix-d-remaining-open-questions)). A video commenter cut a simple rectangle. A dealer install cut the full shape so wiring could be added later.
 - The middle bottom edge of the bumper under the hitch can feel a bit loose after the install. Other owners report that's normal ([RAV4World](https://www.rav4world.com/threads/2022-rav4-prime-oem-hitch-installation-details-costs-and-pictures.326601/)).
 - Dealer labor quotes run about $300–$900, so doing it yourself saves a lot.
 
 ## Appendix D: Remaining open questions
-- [ ] Mudguard type: none, short, or long? (Determines the screw and clip counts in 2.1–2.2.)
+- [ ] Mudguard type: **short or long**? Mudguards are fitted. (Determines the screw and clip counts in 2.1–2.2.)
+- [ ] Bumper cutout: **full template shape**, or **receiver opening only** since no trailer wiring is planned?
 - [ ] One-piece or two-piece bumper cover? (Determines step 7.5.)
 - [ ] Is a tie-down hook fitted? (Step 3.2.)
 - [ ] Hitch plug (#10): replacement requested from the seller?
