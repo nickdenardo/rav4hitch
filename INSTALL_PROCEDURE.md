@@ -17,7 +17,7 @@
 - [ ] Bolts, nuts, and washers (12 mounting points in total: 8 to the chassis rails and 4 from side arms to the hitch)
 - [ ] Shims
 - [ ] Two-piece bumper cutout template
-- [x] Edge trim strip for the bumper cutout **(verify it's in the kit)**
+- [x] Edge trim strip for the bumper cutout
 - [ ] Receiver cover/plug
 - [ ] Toyota instruction sheet
 
