@@ -9,42 +9,45 @@ Plan and track a DIY install of the **Genuine Toyota OEM tow hitch** on the owne
 | Field | Value |
 |---|---|
 | Year / Model / Trim | 2025 Toyota RAV4 XLE |
-| Drivetrain | AWD |
+| Drivetrain / powertrain | AWD, **gas** (not hybrid) |
 | Color | Ice Cap |
-| VIN | `2T3P1RFV2SW603467` |
-| VIN decode (unverified) | `2T3` = Toyota Canada; `P1RFV` = gas 2.5L XLE AWD (not hybrid); `S` = 2025 MY; `W` = Woodstock, ON plant |
+| VIN | `2T3P1RFV2SW603467` (`S` = 2025 model year) |
+
+**Car-specific facts (confirmed by the owner):**
+- **Gas model:** only the 12 V battery in the engine bay. Skip guide step 4, which covers the hybrid auxiliary battery.
+- **No kick sensor / hands-free liftgate**, so the guide's "Conflicts" entry and step 9-j don't apply.
+- **Missing from the box:** hitch plug (item #10), the paper instructions, and the template. The PDF in this repo replaces the instructions and template. Get the plug from the seller.
 
 ## Hitch
-- Part number **PK960-42R10** (supersedes **PK960-42K10**). Fits 2019–2025 RAV4 and RAV4 Hybrid.
-- Bolt-on, but requires removing the rear bumper fascia and the bumper beam, and cutting a hole in the fascia.
-- 8 chassis bolts plus 4 side-arm bolts, torqued to 90 Nm / 66.4 ft-lbf (from the video, still to be confirmed).
+- Part **PK960-42R10**, which supersedes **PK960-42K10**. Fits 2019+ RAV4 and RAV4 HV.
+- The side arms are identified by the guide's item numbers (#4–#7), not by stamps.
+- Hitch bolts: **90 N·m (66 ft·lbf)**. The hard-to-reach outer side-arm bolts use an open-end torque head with a corrected setting (guide step 16).
 
 ## Sources (in order of authority)
-1. **Toyota instruction sheet** in the hitch box. It is authoritative and overrides everything else here.
-2. **Reference video:** [Morozov Automotive: OEM Toyota Hitch Installation](https://www.youtube.com/watch?v=VWlfbtvPAv8). Key timestamps:
-   - 0:00–2:40: intro, receiver height/clearance comparison
-   - 2:40–4:00: unboxing the kit
-   - 4:00–8:40: bumper fascia removal
-   - 10:40–11:45: bumper beam removal (6 × 14 mm), chassis plug stickers
-   - 11:45–13:15: side arms (5/7 right, 4/6 left)
-   - 13:15–15:45: hitch mount, shims, torque
-   - 15:40–16:50: template and bumper cutout
-   - 16:50–20:00: reassembly
-3. **YouTube comments** on that video: practical tips, recorded in `INSTALL_PROCEDURE.md` Appendix C.
-4. Trailer wiring is a separate job: [OEM wiring harness video](https://youtu.be/3_eKGti5Ivs).
+1. **`toyota_rav4_hitch_instructions.pdf`**: the official Toyota guide, PK960-42K10, Issue A 04/24/2019, 27 pages. It is authoritative.
+   - p. 1–2: kit contents and tools
+   - pp. 3–22: procedure, steps 1–24
+   - p. 23: checklist
+   - **pp. 25 and 27: the cutout template halves.** Print at 100% and check the 50 mm scale markers.
+2. **Reference video:** [Morozov Automotive: OEM Toyota Hitch Installation](https://www.youtube.com/watch?v=VWlfbtvPAv8). Good visuals of the real job, but secondary to the guide.
+3. **Forums and comments:** practical tips, collected in `INSTALL_PROCEDURE.md` Appendix C.
+4. Trailer wiring is a separate kit and job (PK5D0-42K11-WH): [OEM wiring harness video](https://youtu.be/3_eKGti5Ivs).
 
 ## Repo layout
-- `INSTALL_PROCEDURE.md`: the main step-by-step procedure with checkboxes, torque table, fastener checklist, tips, and open questions.
+- `INSTALL_PROCEDURE.md`: the main step-by-step procedure, keyed to guide step and page numbers. It includes the torque table, fastener checklist, tips, and open questions.
+- `toyota_rav4_hitch_instructions.pdf`: the official guide and template.
+- `unboxing/`: photos of the kit as received.
 - `README.md`: overview and links.
-- `notes/` (create as needed): measurements, photos, a parts receipt, and an install-day log.
+- `notes/` (create as needed): measurements, an install-day log, and anything else.
 
 ## Conventions
-- Give torque in both **Nm and ft-lbf**.
-- Mark any value not confirmed against the Toyota sheet with **(verify)**. Remove the tag only once it has been confirmed, and note the source.
-- Keep steps numbered (`1.1`, `1.2`, …) with `- [ ]` checkboxes so the doc can be ticked off in the garage.
+- Give torque in both **N·m and ft·lbf** (or in·lbf).
+- Cite the guide step and page for every procedure section. If a video or forum tip conflicts with the guide, the guide wins. Label secondary tips as such.
+- Use **(verify)** only for things still unconfirmed by the guide or by the owner looking at the car.
+- Keep steps numbered (`1.1`, `1.2`, …) with `- [ ]` checkboxes. **Preserve the owner's existing ticks** when editing.
 - Put safety warnings **before** the steps they apply to.
-- Reference video timestamps next to each section heading.
-- When the owner reports findings from the actual install (fastener counts, sizes, surprises), update the procedure and resolve the open questions in Appendix D.
+- When the owner reports findings from the car (mudguard type, bumper type, tie-down hook, connector count), update the procedure and close the matching item in Appendix D.
+- Don't commit unrelated personal photos or shipping labels. Check `unboxing/` before any commit.
 
 ## Out of scope (for now)
-- Trailer wiring harness and connector bracket. Add it as a separate doc when the owner is ready.
+- Trailer wiring harness and 4-pin connector bracket. Add it as a separate doc when the owner is ready.
