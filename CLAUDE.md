@@ -18,13 +18,15 @@ Plan and track a DIY install of the **Genuine Toyota OEM tow hitch** on the owne
 - **Power liftgate, no kick sensor.** The guide's hands-free conflict and step 9-j don't apply. Open the liftgate before disconnecting the battery, and check its operation (and re-initialize it if needed) after reconnecting.
 - **Stop-start equipped:** the battery terminal matches guide Fig. 3-2.
 - **Mudguards fitted** (short or long type still to be confirmed).
-- **No trailer wiring planned.**
-- **Missing from the box:** hitch plug (item #10), the paper instructions, and the template. The PDF in this repo replaces the instructions and template. Get the plug from the seller.
+- **No trailer wiring planned**, so the bumper gets a **receiver-only cutout**: the right-half template (p. 27) is used on both sides, mirrored for the left. The left half's wiring-bracket extension is not cut.
+- **Missing from the box:** hitch plug (item #10, owner won't replace it), the paper instructions, and the template. The PDF in this repo replaces the instructions and template, and the owner has printed them.
+- **No torque wrench:** the owner will tighten by feel. Keep the guide's specs as reference targets and recommend re-checking the bolts after the first few hundred miles. Don't re-raise torque-wrench advice.
+- **From the `vehicle/` photos:** the bumper looks two-piece, and no tie-down hook was seen (both to be confirmed with the bumper off). Mudguard type is unknown; count the screws at removal.
 
 ## Hitch
 - Part **PK960-42R10**, which supersedes **PK960-42K10**. Fits 2019+ RAV4 and RAV4 HV.
 - The side arms are identified by the guide's item numbers (#4–#7), not by stamps.
-- Hitch bolts: **90 N·m (66 ft·lbf)**. The hard-to-reach outer side-arm bolts use an open-end torque head with a corrected setting (guide step 16).
+- Hitch bolts: guide spec **90 N·m (66 ft·lbf)**, tightened in the order ① chassis, ② side arm, ③ outer arm (guide step 16). This install tightens by feel, with no torque wrench.
 
 ## Sources (in order of authority)
 1. **`toyota_rav4_hitch_instructions.pdf`**: the official Toyota guide, PK960-42K10, Issue A 04/24/2019, 27 pages. It is authoritative.
@@ -40,6 +42,7 @@ Plan and track a DIY install of the **Genuine Toyota OEM tow hitch** on the owne
 - `INSTALL_PROCEDURE.md`: the main step-by-step procedure, keyed to guide step and page numbers. It includes the torque table, fastener checklist, tips, and open questions.
 - `toyota_rav4_hitch_instructions.pdf`: the official guide and template.
 - `unboxing/`: photos of the kit as received.
+- `vehicle/`: photos of the car's rear, underside, and mudguards before the install.
 - `README.md`: overview and links.
 - `notes/` (create as needed): measurements, an install-day log, and anything else.
 

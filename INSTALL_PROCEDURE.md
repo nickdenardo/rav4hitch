@@ -29,7 +29,7 @@ The side arms aren't stamped. "#4–#7" are the guide's item numbers. Tell them 
 | [ ] | #7 | 1 | Flat side arm, **RH** |
 | [ ] | #8 | 1 | Pin & R-clip |
 | [ ] | #9 | 1 | Hardware bag (see below) |
-| ❌ | #10 | 1 | Hitch plug: **missing from the box. Request it from the seller.** |
+| n/a | #10 | 1 | Hitch plug: missing from the box, not being replaced |
 | [x] | #11 | 1 | Bumper cover trim |
 | [ ] | #12 | 1 | Capacity label |
 | [ ] | #13 | 1 | 8" wire tie |
@@ -46,16 +46,15 @@ The paper instructions and template were also missing from the box. The PDF in t
 - [ ] 3/8" and 1/2" drive ratchets, medium extensions
 - [ ] Sockets **10, 12, 13, 14, 17, 18, 19 mm**. Also 8 mm for the wheel-arch screws (video).
 - [ ] **18 mm and 19 mm wrenches**. A **19 mm ratcheting wrench** is strongly recommended because the passenger side is cramped (forum tip).
-- [ ] **Torque wrench** that reaches at least **90 N·m (66 ft·lbf)**
-- [ ] **19 mm open-end torque head (crowfoot), no more than 12.7 mm thick**, for the ③ bolts in [section 6](#6-torque-the-hitch-guide-16-p-16)
+- [ ] A **long-handled ratchet (10"+)** for final-tightening the hitch bolts. No torque wrench is used ([section 6](#6-final-tighten-the-hitch-guide-16-p-16)).
 - [ ] Clip removal tool, plastic trim tools, Phillips #2, small flat screwdriver
 - [ ] Drill with a **22 mm** bit or step bit, **tin snips**, scissors, scraper
 - [ ] Shop towel, painter's/protective tape, blankets or cardboard
 - [ ] Spare push clips (they break easily), headlamp, gloves, safety glasses
 
-### Print the template *(Guide pp. 25 & 27)*
-- [ ] Print **page 25 (left half)** and **page 27 (right half)** of the PDF at **100% / Actual size**, not "Fit to page".
-- [ ] On **both** printouts, measure the **50 mm** scale markers in both directions with a ruler. If either is off, fix the printer scaling and reprint.
+### Print the template *(Guide p. 27)*
+- [x] Print **page 27 (right half)** of the PDF at **100% / Actual size**, not "Fit to page". This install cuts the receiver opening only (section 7), and the right half is used for both sides. Page 25 (left half, with the extra wiring-bracket cut) is optional, for reference.
+- [ ] Measure the **50 mm** scale markers in both directions with a ruler. If they're off, fix the printer scaling and reprint.
 
 ### Plan
 - Allow **3–5 hours** and have a helper for the bumper and the hitch lift.
@@ -78,7 +77,7 @@ The paper instructions and template were also missing from the box. The PDF in t
 
 Do each step on **both** sides unless it says otherwise. Keep all fasteners.
 
-- [ ] **2.1 Mudguards** *(Guide 5)*: remove **4 screws** (short-type mudguard, Fig. 5-1) or **5 screws** (long type, Fig. 5-3) per side. This car **has mudguards**. Check whether they're the short or long type.
+- [ ] **2.1 Mudguards** *(Guide 5)*: remove **4 screws** (short-type mudguard, Fig. 5-1) or **5 screws** (long type, Fig. 5-3) per side. This car **has mudguards**. The photos in `vehicle/` don't settle short vs long, so **count the screws** as you remove them and note the number in Appendix B.
 - [ ] **2.2 Rear bumper side seals** *(Guide 6)*: the fastener count depends on side and mudguard type:
 
   | Side | No mudguard | Short mudguard | Long mudguard |
@@ -108,7 +107,7 @@ Do each step on **both** sides unless it says otherwise. Keep all fasteners.
 ## 3. Prepare the chassis *(Guide 10–12, pp. 12–13; video ≈ 10:40–11:45)*
 
 - [ ] **3.1** Remove the **6 bolts** (14 mm) and the **rear bumper reinforcement** (the aluminum beam), freeing its 2 guides. **Throw away the reinforcement and its bolts**, because the hitch replaces it.
-- [ ] **3.2 Tie-down hook (if equipped):** remove the **2 M12 bolts** holding the hook to the **right-side** floor member and discard the hook. **Put those bolts back into the empty holes and torque them to 66 N·m (49 ft·lbf).**
+- [ ] **3.2 Tie-down hook (if equipped):** remove the **2 M12 bolts** holding the hook to the **right-side** floor member and discard the hook. **Put those bolts back into the empty holes and tighten them firmly** (guide spec 66 N·m / 49 ft·lbf). No hook was visible in the `vehicle/` photos, so this step probably doesn't apply. Confirm once the bumper is off.
 - [ ] **3.3** Remove the **8 plug-hole stickers** to expose the M12 weld nuts. There are 4 per rail, 2 inboard and 2 outboard. Discard the stickers.
 
 ---
@@ -134,21 +133,17 @@ Do each step on **both** sides unless it says otherwise. Keep all fasteners.
 
 ---
 
-## 6. Torque the hitch *(Guide 16, p. 16)*
+## 6. Final-tighten the hitch *(Guide 16, p. 16)*
+
+> **No torque wrench will be used** (owner's decision). The guide's spec is **90 N·m (66 ft·lbf)** for all 12 bolts, marked as a safety torque. To get close by hand: torque = force × handle length, so 66 ft·lbf is about **80 lb of firm pull at the end of a 10" ratchet**, or about **65 lb on a 12" handle**. Tighten to a firm, steady pull. Don't stand on or jerk the wrench, because the M12 weld nuts in the rails can strip.
 
 On the **right side**, in this order, then **repeat on the left** (Fig. 16-1):
 
-- [ ] **6.1** ① **2 chassis attachment bolts**: **90 N·m (66 ft·lbf)**
-- [ ] **6.2** ② **2 side-arm attachment bolts**: **90 N·m (66 ft·lbf)**
-- [ ] **6.3** ③ **2 bolts on the outer side arm**: these are tight against the body, so use the **19 mm open-end torque head** and set the wrench to the corrected value **TB**:
-
-  > **TB = 90 × A ÷ (A + B)**
-  > A = torque wrench length (from the square drive to the center of the handle grip), B = extra length the open-end head adds.
-  > *Example:* A = 400 mm, B = 50 mm → TB = 90 × 400 ÷ 450 = **80 N·m (59 ft·lbf)**. Measure your own wrench and head.
-
-  🛑 Using an extension or crowfoot **without** correcting the setting over-torques the bolt and can damage parts.
+- [ ] **6.1** ① **2 chassis attachment bolts**
+- [ ] **6.2** ② **2 side-arm attachment bolts**
+- [ ] **6.3** ③ **2 bolts on the outer side arm**: these sit tight against the body, so use a **19 mm wrench** (ratcheting is easiest). A wrench's handle is shorter than a ratchet's, so it takes more pull to reach the same tightness.
 - [ ] **6.4** Repeat 6.1–6.3 on the **left side**.
-- [ ] **6.5** Paint-mark every torqued bolt (12 total).
+- [ ] **6.5** Paint-mark every bolt (12 total) so you can see later if one has turned.
 
 ---
 
@@ -156,12 +151,16 @@ On the **right side**, in this order, then **repeat on the left** (Fig. 16-1):
 
 > You can enlarge a hole but you can't make it smaller. Check everything twice before drilling.
 
-- [ ] **7.1** Trim each printed half along its dashed outline and join them at the **"JOINING PART / CENTRELINE"** edges.
-- [ ] **7.2** Tape the template to the **outside** of the bumper. Line up the **"LOWER EDGE OF BUMPER"** line with the bumper's lower edge, and **center the joint on the bumper's centerline**.
-- [ ] **7.3** Compare against Fig. 17-1: the opening sits **47 mm** in from the step on each side and **15 mm** below the upper edge. If it doesn't line up, re-check your centering and the print scale.
-- [ ] **7.4** Drill the **5 × 22 mm holes** marked on the template, then cut between them along the outline with **tin snips** or scissors.
-- [ ] **7.5** **Two-piece bumper** (upper and lower covers joined at a seam, guide p. 18): on the inside, **trim the joint** so the join line is fully cut ("Trim this portion at the joint"). A one-piece bumper (p. 19) doesn't need this.
-- [ ] **7.6** Smooth the cut edge. Fit the **bumper cover trim (#11)** starting at the bottom point shown in **Fig. 18-1** and work all the way round until the loop closes. Press firmly at the corners, then cut off the extra.
+> **Receiver opening only.** No trailer wiring is planned, so we're **not** cutting the template's lower-left extension, which is space for the wiring connector bracket (Fig. 19-2). The **right half (p. 27)** is already just the receiver rectangle, so use it for **both** sides, flipped over for the left. The left half (p. 25) is only for reference. If wiring is ever added, the bumper will need a second cut.
+
+- [ ] **7.1** Cut out the **right-half template (p. 27)** along its dashed outline. Keep the "LOWER EDGE OF BUMPER" line and the centerline edge.
+- [ ] **7.2** Find and mark the **bumper's centerline** on tape. Measure the bumper's full width and halve it, then cross-check against the center of the receiver behind it.
+- [ ] **7.3 Right side:** tape the template to the **outside** of the bumper, with its centerline edge on your centerline mark and its "LOWER EDGE OF BUMPER" line on the bumper's lower edge. Trace the outline and mark the **2 hole centers**.
+- [ ] **7.4 Left side:** **flip the template over** to mirror it, line it up on the same centerline and lower edge, and trace and mark the other **2 hole centers**. The result should be one symmetric rectangle centered on the receiver.
+- [ ] **7.5 Sanity check before cutting:** the top of the opening should sit **15 mm** below the bumper feature line above it, as in Fig. 17-1. The rectangle should also be centered over the receiver. If anything is off, re-check the centerline and the print scale.
+- [ ] **7.6** Drill the **4 × 22 mm** corner holes, then cut between them along the traced lines with **tin snips** or scissors.
+- [ ] **7.7** **Two-piece bumper** (upper and lower covers joined at a seam, guide p. 18): on the inside, **trim the joint** so the join line is fully cut ("Trim this portion at the joint"). A one-piece bumper (p. 19) doesn't need this. **This car looks two-piece:** the `vehicle/` rear photo shows a horizontal seam across the bottom of the bumper, just under the molded center panel. Confirm from the inside once the bumper is off.
+- [ ] **7.8** Smooth the cut edge. Fit the **bumper cover trim (#11)** starting at the middle of the **bottom edge** so the joint is hidden (as in Fig. 18-1), and work all the way round until the loop closes. Press firmly at the corners, then cut off the extra. With the smaller opening there will be more left over.
 
 ---
 
@@ -185,12 +184,10 @@ On the **right side**, in this order, then **repeat on the left** (Fig. 16-1):
 - [ ] **9.1** Test-fit the **ball mount (#2)** in the receiver and secure it with the **pin and R-clip (#8)**.
 - [ ] **9.2** Clean the ball mount where the label goes, then stick on the **capacity label (#12)** and press it down.
 - [ ] **9.3** Remove the ball mount and **store it in the vehicle**.
-- [ ] **9.4** Fit the **hitch plug (#10)**. *Pending: missing from the kit.*
 
 **Toyota checklist (p. 23):**
-- [ ] Hitch bolts ① and ② at 90 N·m, and ③ at the calculated TB
-- [ ] Battery − terminal at 5.4 N·m
-- [ ] Hitch plug installed
+- [ ] All 12 hitch bolts firmly tightened in the ①→②→③ order and paint-marked (guide spec 90 N·m. No torque wrench is used, see section 6.)
+- [ ] Battery − terminal snug (guide spec 5.4 N·m)
 - [ ] Ball mount stored securely in the vehicle
 - [ ] Capacity label installed
 - [ ] Visual inspection: no scuffs or scratches from the install
@@ -199,17 +196,18 @@ On the **right side**, in this order, then **repeat on the left** (Fig. 16-1):
 - [ ] Tail, brake, reverse, turn, and license-plate lamps all work.
 - [ ] Power liftgate opens and closes normally.
 - [ ] Start the car: **no Blind Spot Monitor / Rear Cross Traffic Alert** or other warnings.
-- [ ] *(Good practice, not a guide requirement)* Re-check hitch bolt torque after the first tow or a few hundred miles.
+- [ ] *(Strongly recommended, since no torque wrench is used)* Re-check that the hitch bolts are tight and the paint marks haven't moved after a few hundred miles and after the first tow.
 
 ---
 
-## Appendix A: Torque table (all from the guide)
+## Appendix A: Torque specs (reference, from the guide)
+*No torque wrench is used for this install. These are the targets to tighten toward by feel (see section 6).*
 
 | Fastener | Qty | Size / tool | Torque | Guide |
 |---|---|---|---|---|
 | Hitch ① chassis attachment bolts | 4 (2/side) | M12, 18–19 mm | **90 N·m (66 ft·lbf)** | 16, p. 16 |
 | Hitch ② side-arm attachment bolts | 4 (2/side) | M12, 18–19 mm | **90 N·m (66 ft·lbf)** | 16, p. 16 |
-| Hitch ③ outer side-arm bolts | 4 (2/side) | 19 mm open-end torque head | **TB = 90 × A ÷ (A+B)** | 16, p. 16 |
+| Hitch ③ outer side-arm bolts | 4 (2/side) | 19 mm wrench | **90 N·m (66 ft·lbf)** | 16, p. 16 |
 | Tie-down hook bolts (reinstalled in empty holes) | 2 | M12 | **66 N·m (49 ft·lbf)** | 11, p. 13 |
 | Battery negative terminal nut | 1 | 10 mm | **5.4 N·m (48 in·lbf)** | 23, p. 22 |
 | Bumper reinforcement bolts | 6 | 14 mm | Removed and **discarded** | 10, p. 13 |
@@ -234,14 +232,12 @@ On the **right side**, in this order, then **repeat on the left** (Fig. 16-1):
 - A **19 mm ratcheting wrench** saves a lot of time, especially on the cramped passenger side ([RAV4World](https://www.rav4world.com/threads/diy-oem-hitch-install.312376/)).
 - The bumper clips (often green) break easily. Use a trim tool to open the channel before pulling, and have spares.
 - A jigsaw or oscillating tool also works for the cutout, but have someone hold the bumper steady.
-- The template's lower-left extension makes room for the trailer-wiring connector bracket. **No wiring is planned for this car**, so whether to cut the full shape or only the receiver opening is an open decision ([Appendix D](#appendix-d-remaining-open-questions)). A video commenter cut a simple rectangle. A dealer install cut the full shape so wiring could be added later.
+- The template's lower-left extension makes room for the trailer-wiring connector bracket. **No wiring is planned**, so this install cuts the **receiver opening only** (section 7), as a video commenter did. The catch: adding wiring later means a second cut.
 - The middle bottom edge of the bumper under the hitch can feel a bit loose after the install. Other owners report that's normal ([RAV4World](https://www.rav4world.com/threads/2022-rav4-prime-oem-hitch-installation-details-costs-and-pictures.326601/)).
 - Dealer labor quotes run about $300–$900, so doing it yourself saves a lot.
 
 ## Appendix D: Remaining open questions
-- [ ] Mudguard type: **short or long**? Mudguards are fitted. (Determines the screw and clip counts in 2.1–2.2.)
-- [ ] Bumper cutout: **full template shape**, or **receiver opening only** since no trailer wiring is planned?
-- [ ] One-piece or two-piece bumper cover? (Determines step 7.5.)
-- [ ] Is a tie-down hook fitted? (Step 3.2.)
-- [ ] Hitch plug (#10): replacement requested from the seller?
+- [ ] Mudguard type: **short or long**? Mudguards are fitted and the photos don't settle it. **Count the screws** at step 2.1: 4 means short, 5 means long. (Determines the side-seal clip counts in 2.2.)
+- [ ] Bumper cover: photos suggest **two-piece**. Confirm at step 7.7.
+- [ ] Tie-down hook: none seen in the photos. Confirm at step 3.2.
 - [ ] The guide is for PK960-42K10. PK960-42R10 is its listed replacement, so any differences should be minor, but note anything that doesn't match.
